@@ -1,5 +1,11 @@
 <div align="center">
 
+### 🤖 ASP.NET Practical Guide — Created by Mani
+
+[![Open ChatGPT Guide](https://img.shields.io/badge/ChatGPT-Open%20Practical%20Guide-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/c/6b196119-11cc-83ee-89fe-f5fc04ab9bfc)
+
+[**Open ChatGPT for easier learning and step-by-step code explanations**](https://chatgpt.com/c/6b196119-11cc-83ee-89fe-f5fc04ab9bfc)
+
 ![ASP.NET Practical Lab created by Mani](assets/readme/hero.svg)
 
 **💀 ASP.NET Practical Lab created by Manii🎖️ — by mani-art007**
