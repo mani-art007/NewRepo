@@ -1,6 +1,6 @@
 <div align="center">
 
-![ASP.NET Practical Lab](assets/readme/hero.svg)
+![ASP.NET Practical Lab created by Mani](assets/readme/hero.svg)
 
 **💀 ASP.NET Practical Lab created by Manii🎖️ — by mani-art007**
 
