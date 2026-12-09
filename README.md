@@ -2,7 +2,7 @@
 
 ![ASP.NET Practical Lab](assets/readme/hero.svg)
 
-**💀 ASP.NET Practical Lab — by mani-art007**
+**💀 ASP.NET Practical Lab created by Manii🎖️ — by mani-art007**
 
 Nine neatly indented experiments, colorful interfaces and separate ASPX / C# source files.
 
