@@ -1,24 +1,24 @@
-# 💀 ASP.NET Practical Lab
+<div align="center">
 
-**9 practical programs · C# · ASP.NET Web Forms · .NET Framework 4.7.2**
+![ASP.NET Practical Lab](assets/readme/hero.svg)
 
-A colorful, neatly indented collection based on the supplied ASP.NET lab PDF. Each experiment has a separate `Default.aspx` and `Default.aspx.cs` file, with a shared responsive CSS theme.
+**💀 ASP.NET Practical Lab — by mani-art007**
 
-## 📚 Programs
+Nine neatly indented experiments, colorful interfaces and separate ASPX / C# source files.
 
-| No. | Experiment | Source files |
-| --- | --- | --- |
-| 01 | Simple ASP.NET Web Application | [ASPX](ASP.NET-Practicals/01-Web-Applications/Default.aspx) · [C#](ASP.NET-Practicals/01-Web-Applications/Default.aspx.cs) |
-| 02 | Enter Your Details | [ASPX](ASP.NET-Practicals/02-HTML-Controls/Default.aspx) · [C#](ASP.NET-Practicals/02-HTML-Controls/Default.aspx.cs) |
-| 03 | Student Registration | [ASPX](ASP.NET-Practicals/03-Server-Controls/Default.aspx) · [C#](ASP.NET-Practicals/03-Server-Controls/Default.aspx.cs) |
-| 04 | Registration Form | [ASPX](ASP.NET-Practicals/04-Web-Controls/Default.aspx) · [C#](ASP.NET-Practicals/04-Web-Controls/Default.aspx.cs) |
-| 05 | List Controls Example | [ASPX](ASP.NET-Practicals/05-List-Controls/Default.aspx) · [C#](ASP.NET-Practicals/05-List-Controls/Default.aspx.cs) |
-| 06 | Registration | [ASPX](ASP.NET-Practicals/06-Rich-Validation-Controls/Default.aspx) · [C#](ASP.NET-Practicals/06-Rich-Validation-Controls/Default.aspx.cs) |
-| 07 | Student Data Management | [ASPX](ASP.NET-Practicals/07-Data-Controls/Default.aspx) · [C#](ASP.NET-Practicals/07-Data-Controls/Default.aspx.cs) |
-| 11 | Add Student | [ASPX](ASP.NET-Practicals/11-XML-Classes/Default.aspx) · [C#](ASP.NET-Practicals/11-XML-Classes/Default.aspx.cs) |
-| 12 | Online Examination | [ASPX](ASP.NET-Practicals/12-Online-Examination/Default.aspx) · [C#](ASP.NET-Practicals/12-Online-Examination/Default.aspx.cs) |
+[**Browse source code**](ASP.NET-Practicals) · [**Dashboard source**](ASP.NET-Practicals/index.html) · [**Run instructions**](#-run-in-visual-studio-2019-windows)
 
-The original PDF skips experiments 8, 9 and 10.
+</div>
+
+## 🎨 Practical program gallery
+
+| | | |
+| :---: | :---: | :---: |
+| [![Program 01: WEB APPLICATIONS](assets/readme/program-01.svg)](ASP.NET-Practicals/01-Web-Applications)<br/>[ASPX](ASP.NET-Practicals/01-Web-Applications/Default.aspx) · [C#](ASP.NET-Practicals/01-Web-Applications/Default.aspx.cs) | [![Program 02: HTML CONTROLS](assets/readme/program-02.svg)](ASP.NET-Practicals/02-HTML-Controls)<br/>[ASPX](ASP.NET-Practicals/02-HTML-Controls/Default.aspx) · [C#](ASP.NET-Practicals/02-HTML-Controls/Default.aspx.cs) | [![Program 03: SERVER CONTROLS](assets/readme/program-03.svg)](ASP.NET-Practicals/03-Server-Controls)<br/>[ASPX](ASP.NET-Practicals/03-Server-Controls/Default.aspx) · [C#](ASP.NET-Practicals/03-Server-Controls/Default.aspx.cs) |
+| [![Program 04: WEB CONTROLS](assets/readme/program-04.svg)](ASP.NET-Practicals/04-Web-Controls)<br/>[ASPX](ASP.NET-Practicals/04-Web-Controls/Default.aspx) · [C#](ASP.NET-Practicals/04-Web-Controls/Default.aspx.cs) | [![Program 05: LIST CONTROLS](assets/readme/program-05.svg)](ASP.NET-Practicals/05-List-Controls)<br/>[ASPX](ASP.NET-Practicals/05-List-Controls/Default.aspx) · [C#](ASP.NET-Practicals/05-List-Controls/Default.aspx.cs) | [![Program 06: VALIDATION](assets/readme/program-06.svg)](ASP.NET-Practicals/06-Rich-Validation-Controls)<br/>[ASPX](ASP.NET-Practicals/06-Rich-Validation-Controls/Default.aspx) · [C#](ASP.NET-Practicals/06-Rich-Validation-Controls/Default.aspx.cs) |
+| [![Program 07: DATA CONTROLS](assets/readme/program-07.svg)](ASP.NET-Practicals/07-Data-Controls)<br/>[ASPX](ASP.NET-Practicals/07-Data-Controls/Default.aspx) · [C#](ASP.NET-Practicals/07-Data-Controls/Default.aspx.cs) | [![Program 11: XML CLASSES](assets/readme/program-11.svg)](ASP.NET-Practicals/11-XML-Classes)<br/>[ASPX](ASP.NET-Practicals/11-XML-Classes/Default.aspx) · [C#](ASP.NET-Practicals/11-XML-Classes/Default.aspx.cs) | [![Program 12: ONLINE EXAM](assets/readme/program-12.svg)](ASP.NET-Practicals/12-Online-Examination)<br/>[ASPX](ASP.NET-Practicals/12-Online-Examination/Default.aspx) · [C#](ASP.NET-Practicals/12-Online-Examination/Default.aspx.cs) |
+
+> Select a colorful card to open its program folder, or use the ASPX / C# links below each card. The original PDF skips experiments 8, 9 and 10.
 
 ## 🚀 Run in Visual Studio 2019 (Windows)
 

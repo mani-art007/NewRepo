@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-label="ASP.NET Practical Lab">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171344"/><stop offset=".5" stop-color="#4023a3"/><stop offset="1" stop-color="#075985"/></linearGradient>
+    <linearGradient id="a"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#f0abfc"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="960" height="290" rx="24" fill="url(#g)"/>
+  <rect width="960" height="290" rx="24" fill="url(#grid)"/>
+  <circle cx="889" cy="35" r="130" fill="#22d3ee" opacity=".1"/>
+  <circle cx="870" cy="255" r="108" fill="#e879f9" opacity=".12"/>
+  <path d="M805 93l-42 42 42 42m66-84 42 42-42 42m-19-101-28 118" stroke="#a5f3fc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".8"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="38" y="32" width="284" height="30" rx="15" fill="#ffffff" opacity=".13"/>
+    <text x="52" y="52" font-size="13" font-weight="700" letter-spacing="2" fill="#a5f3fc">COMPUTER SCIENCE / LAB 01–12</text>
+    <text x="38" y="124" font-size="54" font-weight="800" fill="#fff">ASP.NET Practical Lab</text>
+    <text x="40" y="159" font-size="21" fill="#e0e7ff">C# · Web Forms · Visual Studio 2019</text>
+    <rect x="40" y="190" width="174" height="43" rx="10" fill="#312e81" stroke="#818cf8"/>
+    <rect x="226" y="190" width="174" height="43" rx="10" fill="#164e63" stroke="#22d3ee"/>
+    <rect x="412" y="190" width="207" height="43" rx="10" fill="#581c87" stroke="#e879f9"/>
+    <text x="127" y="217" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">09 EXPERIMENTS</text>
+    <text x="313" y="217" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">18 CODE FILES</text>
+    <text x="515" y="217" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">.NET FRAMEWORK 4.7.2</text>
+    <rect x="40" y="254" width="880" height="4" rx="2" fill="url(#a)"/>
+  </g>
+</svg>
