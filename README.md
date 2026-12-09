@@ -10,9 +10,9 @@
 
 **💀 ASP.NET Practical Lab created by Manii🎖️ — by mani-art007**
 
-Nine neatly indented experiments, colorful interfaces and separate ASPX / C# source files.
+Nine neatly indented experiments — the same ASPX and C# source code shown in the ChatGPT practical guide.
 
-[**Browse source code**](ASP.NET-Practicals) · [**Dashboard source**](ASP.NET-Practicals/index.html) · [**Run instructions**](#-run-in-visual-studio-2019-windows)
+[**Browse source code**](ASP.NET-Practicals) · [**Run instructions**](#-run-in-visual-studio-2019-windows)
 
 </div>
 
@@ -28,18 +28,11 @@ Nine neatly indented experiments, colorful interfaces and separate ASPX / C# sou
 
 ## 🚀 Run in Visual Studio 2019 (Windows)
 
-1. Clone this repository.
-2. Install the **ASP.NET and web development** workload and .NET Framework 4.7.2 targeting pack.
-3. Open Visual Studio 2019 → **File → Open → Web Site** (if the option is unavailable, ensure Web Forms tooling is installed).
-4. Select the `ASP.NET-Practicals` folder as the file-system website.
-5. Right-click `index.html` and choose **View in Browser** (or set it as the start page and run with IIS Express).
-6. Click a practical card to open its ASP.NET page. Do not open the .aspx files directly from Windows Explorer.
+Create a separate ASP.NET Web Forms (.NET Framework) project or website for each practical. Copy the two source files from the corresponding folder. Match the generated project namespace, page directive and designer controls as required by Visual Studio. The source files here are preserved as presented in the ChatGPT guide, not modified to form a single runnable website.
 
-## 🎨 Theme and implementation notes
+## 📝 Source notes
 
-- [Dashboard](ASP.NET-Practicals/index.html) and [shared CSS](ASP.NET-Practicals/styles.css) provide a different accent for every practical.
-- Website-style `CodeFile` directives and unique namespaces avoid generated designer-file dependencies. The original lab logic is retained, with older C# syntax for compatibility.
-- User text is HTML-encoded before displaying; independent list-control buttons no longer trigger the country validator.
-- XML records are created in `App_Data/students.xml`, which is excluded from Git. The hosting process needs write permission.
-- Program 2 retains the original Gmail suffix check and uses ASP.NET server controls, as in the source PDF.
-- Source was reviewed for structure, but not compiled or executed in Windows/IIS Express here. GitHub itself cannot execute ASP.NET Web Forms.
+- All nine experiments (1–7, 11 and 12) retain their original ChatGPT code, indentation, namespaces and logic.
+- The colorful README banner and gallery are for navigation only.
+- Programs 8, 9 and 10 are absent from the supplied PDF.
+- The original lab examples have not been compiled or runtime-tested here. Some are educational examples and need further validation or security hardening for production.
