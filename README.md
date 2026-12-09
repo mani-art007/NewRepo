@@ -1,4 +1,4 @@
-# 🌈 ASP.NET Practical Lab
+# 💀 ASP.NET Practical Lab
 
 **9 practical programs · C# · ASP.NET Web Forms · .NET Framework 4.7.2**
 
