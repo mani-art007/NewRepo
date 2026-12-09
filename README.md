@@ -1,8 +1,8 @@
-<div align="center">
+<div align="center">https://chatgpt.com/share/6b196b1f-9398-83e8-8c90-cd9728346295
 
 ### 🤖 ASP.NET Practical Guide — Created by Mani
 
-[![Open ChatGPT Guide](https://img.shields.io/badge/ChatGPT-Open%20Practical%20Guide-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/c/6b196119-11cc-83ee-89fe-f5fc04ab9bfc)
+[![Open ChatGPT Guide](https://img.shields.io/badge/ChatGPT-Open%20Practical%20Guide-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/share/6b196b1f-9398-83e8-8c90-cd9728346295)
 
 [**Open ChatGPT for easier learning and step-by-step code explanations**](https://chatgpt.com/c/6b196119-11cc-83ee-89fe-f5fc04ab9bfc)
 
