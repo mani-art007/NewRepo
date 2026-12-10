@@ -36,3 +36,7 @@ Create a separate ASP.NET Web Forms (.NET Framework) project or website for each
 - The colorful README banner and gallery are for navigation only.
 - Programs 8, 9 and 10 are absent from the supplied PDF.
 - The original lab examples have not been compiled or runtime-tested here. Some are educational examples and need further validation or security hardening for production.
+
+## Static code viewer (Netlify)
+
+The optional viewer displays both original source files for each program with syntax highlighting and separate copy buttons. It does not run ASP.NET or alter the source. Import this repository into Netlify with the master branch; the included configuration builds with `node build.mjs` and publishes `dist`. For a local preview, run the same command with Node.js and serve the output folder using a local static web server.

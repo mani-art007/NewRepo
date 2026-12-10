@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse and copy neatly indented ASP.NET practical source code.">
+    <meta name="theme-color" content="#244609">
+    <title>ASP.NET Practical Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main class="shell">
+        <header class="hero">
+            <div class="eyebrow">COMPUTER SCIENCE / WEB FORMS</div>
+            <h1>ASP.NET <span>Practical Lab</span></h1>
+            <p>Choose a practical. View the original code. Copy and paste into Visual Studio.</p>
+            <div class="stats"><span>9 programs</span><span>18 source files</span><span>Original formatting</span></div>
+        </header>
+
+        <section class="catalog" aria-labelledby="catalog-title">
+            <div class="section-head">
+                <h2 id="catalog-title">Practical programs</h2>
+                <label class="search"><span class="sr-only">Search programs</span><input id="search" type="search" placeholder="Search by number or name" autocomplete="off"></label>
+            </div>
+            <div id="program-list" class="program-grid"></div>
+            <p id="status" role="status">Loading source code...</p>
+            <p class="note">Programs 8, 9 and 10 are not included in the original collection.</p>
+        </section>
+
+        <section id="viewer" class="viewer" hidden aria-labelledby="program-title">
+            <div class="viewer-head">
+                <div>
+                    <span id="program-number" class="eyebrow"></span>
+                    <h2 id="program-title" tabindex="-1"></h2>
+                    <p>Copy either file separately. Line numbers are never included in copied code.</p>
+                </div>
+                <button id="back" type="button" class="back">↑ All programs</button>
+            </div>
+            <div class="code-panel">
+                <div class="code-head"><div><strong>Default.aspx</strong><small>ASPX / HTML</small></div><button type="button" class="copy" data-file="aspx">Copy code</button></div>
+                <pre tabindex="0" aria-label="Default.aspx source"><code id="aspx-code"></code></pre>
+            </div>
+            <div class="code-panel">
+                <div class="code-head"><div><strong>Default.aspx.cs</strong><small>C# / CODE BEHIND</small></div><button type="button" class="copy" data-file="csharp">Copy code</button></div>
+                <pre tabindex="0" aria-label="Default.aspx.cs source"><code id="csharp-code"></code></pre>
+            </div>
+            <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+        </section>
+        <footer>ASP.NET Practical Lab · Source viewer only · Run Web Forms in Visual Studio / IIS</footer>
+    </main>
+</body>
+</html>
